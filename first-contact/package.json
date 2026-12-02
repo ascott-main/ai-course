@@ -1,0 +1,28 @@
+{
+  "name": "first-contact",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx first_contact.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.21.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.21.0",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.55.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
