@@ -1,0 +1,5 @@
+$ MODELO=chaos pnpm -s start < texto.txt
+intento 1/4 falló (HTTP 429: 429 litellm.RateLimitError: this is a mock rate limit errorNo fallback model group found for original model_group=chaos. Fallbacks=[{'fast': ['ergo-fallback']}, {'smart': ['ergo-fallback']}]. Received Model Group=chaos); reintento en 0.56 s (tope 1 s)
+intento 2/4 falló (HTTP 429: 429 litellm.RateLimitError: this is a mock rate limit errorNo fallback model group found for original model_group=chaos. Fallbacks=[{'fast': ['ergo-fallback']}, {'smart': ['ergo-fallback']}]. Received Model Group=chaos); reintento en 1.31 s (tope 2 s)
+Respuesta de prueba del modelo chaos.
+[exit 0]

@@ -1,0 +1,3 @@
+$ MENSAJES_VACIOS=1 pnpm -s start
+Error: error permanente, no se reintenta: HTTP 400: 400 litellm.BadRequestError: Invalid Message bedrock requires at least one non-system message. Received Model Group=fast
+[exit 1]

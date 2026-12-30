@@ -1,0 +1,4 @@
+$ MAX_TOKENS=10 pnpm -s start < texto.txt
+aviso: la respuesta se cortó por el tope de tokens (MAX_TOKENS=10).
+- El café es una bebida estimulante
+[exit 0]

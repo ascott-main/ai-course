@@ -1,0 +1,17 @@
+{
+  "name": "laboratorio-3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx resumidor.ts"
+  },
+  "packageManager": "pnpm@12.21.0",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.82.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  }
+}

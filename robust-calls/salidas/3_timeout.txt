@@ -1,0 +1,6 @@
+$ TIMEOUT_S=0.001 pnpm -s start < texto.txt
+intento 1/4 falló (timeout (0.001 s)); reintento en 0.54 s (tope 1 s)
+intento 2/4 falló (timeout (0.001 s)); reintento en 1.36 s (tope 2 s)
+intento 3/4 falló (timeout (0.001 s)); reintento en 3.93 s (tope 4 s)
+Error: se agotaron los 4 intentos; último error: timeout (0.001 s)
+[exit 1]

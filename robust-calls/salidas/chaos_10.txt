@@ -1,0 +1,33 @@
+### Ejecución 1
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 2
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 3
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 4
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 5
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 6
+intento 1/4 falló (HTTP 429: 429 litellm.RateLimitError: this is a mock rate limit errorNo fallback model group found for original model_group=chaos. Fallbacks=[{'fast': ['ergo-fallback']}, {'smart': ['ergo-fallback']}]. Received Model Group=chaos); reintento en 0.85 s (tope 1 s)
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 7
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 8
+intento 1/4 falló (HTTP 429: 429 litellm.RateLimitError: this is a mock rate limit errorNo fallback model group found for original model_group=chaos. Fallbacks=[{'fast': ['ergo-fallback']}, {'smart': ['ergo-fallback']}]. Received Model Group=chaos); reintento en 0.18 s (tope 1 s)
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 9
+intento 1/4 falló (HTTP 429: 429 litellm.RateLimitError: this is a mock rate limit errorNo fallback model group found for original model_group=chaos. Fallbacks=[{'fast': ['ergo-fallback']}, {'smart': ['ergo-fallback']}]. Received Model Group=chaos); reintento en 0.63 s (tope 1 s)
+Respuesta de prueba del modelo chaos.
+[exit 0]
+### Ejecución 10
+Respuesta de prueba del modelo chaos.
+[exit 0]
