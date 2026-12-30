@@ -161,3 +161,6 @@ vite.config.ts.timestamp-*
 
 # Archives
 *.zip
+
+# IA plugins
+.codegraph/
